@@ -13,14 +13,14 @@ body {
     padding-top: 60px;
 }
 
-@media (max-width: 450px) {
+@media (max-width: 550px) {
     header > nav {
         margin-right: 0;
         gap: 16px;
     }
 }
 
-@media (max-width: 450px) {
+@media (max-width: 550px) {
     header {
         flex-direction: column;
         height: auto;
@@ -55,7 +55,7 @@ header img {
     object-fit: contain;
 }
 
-@media (max-width: 450px) {
+@media (max-width: 550px) {
     header > nav {
         margin-right: 0;
         gap: 16px;
